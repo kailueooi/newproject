@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mahjong scorekeeper</title>
+<title>mahjong-mou</title>
 <meta name="claude:search" content="A mahjong score tracker for a group of friends. Register three or four players, say or type who won each round, and Claude works out the winning hand for you to check before it is saved. Shows a green table with ivory tiles for each seat, running scores, a round log, standings across sessions and an editable list of hands and points.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Serif+TC:wght@900&display=swap">
 <style>
@@ -41,7 +41,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:10px 6p
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
 </style></head><body>
 <div class="band felt">
- <header><h1>Mahjong scorekeeper</h1><nav id="nav"><button data-tab="table">Table</button><button data-tab="past">Sessions</button><button data-tab="rules">Scoring</button></nav></header>
+ <header><h1>mahjong-mou</h1><nav id="nav"><button data-tab="table">Table</button><button data-tab="past">Sessions</button><button data-tab="rules">Scoring</button></nav></header>
  <p id="status" class="cen" role="status">Loading scores…</p>
  <div id="felt"></div>
  <section id="say" class="cen say" hidden>
